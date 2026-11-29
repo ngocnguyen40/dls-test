@@ -1,0 +1,22 @@
+:root {
+  /* Màu */
+  --dls-color-primary: #FF006A;
+  --dls-color-primary-hover: #E00060;
+  --dls-color-primary-pressed: #C70055;
+  --dls-color-primary-tint: rgba(255, 0, 106, 0.12);
+  --dls-color-text: #111111;
+  --dls-color-text-muted: #6B7280;
+  --dls-color-surface: #FFFFFF;
+  --dls-color-border: #E5E7EB;
+
+  /* Bo góc */
+  --dls-radius-button: 12px;
+  --dls-radius-card: 16px;
+
+  /* Khoảng cách */
+  --dls-space-1: 4px;
+  --dls-space-2: 8px;
+  --dls-space-3: 12px;
+  --dls-space-4: 16px;
+  --dls-space-6: 24px;
+}

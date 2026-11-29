@@ -1,12 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=swap');
 
-:root {
-  --dls-color-primary: #FF006A;
-  --dls-color-primary-hover: #E00060;
-  --dls-color-primary-pressed: #C70055;
-  --dls-color-primary-tint: rgba(255, 0, 106, 0.12);
-  --dls-radius-button: 12px;
-}
 
 .dls-button {
   font-family: 'Inter', -apple-system, sans-serif;
